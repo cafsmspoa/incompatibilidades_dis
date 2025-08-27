@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Consulta Rápida — Incompatibilidades/Duplicidades</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Incompatibilidades/Duplicidades — Dispensação</h1>
+    <p>Digite o nome ou código do medicamento para buscar possíveis incompatibilidades/duplicidades.</p>
+    <input id="searchInput" type="search" placeholder="Ex.: amitriptilina, 1001692, insulina..." autofocus />
+  </header>
+
+  <main>
+    <section id="results"></section>
+    <details>
+      <summary>Como manter os dados atualizados?</summary>
+      <p>Edite o arquivo <code>data/incompatibilidades.csv</code> (UTF-8) e recarregue a página.</p>
+    </details>
+  </main>
+
+  <footer>
+    <small>Uso assistencial. Confirme protocolos locais. Licença MIT.</small>
+  </footer>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>
